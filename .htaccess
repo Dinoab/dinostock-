@@ -1,0 +1,21 @@
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+  
+  # Protect sensitive files
+  <FilesMatch "^(config\.php|\.env|composer\.json|package\.json|schema\.sql)$">
+    Order allow,deny
+    Deny from all
+  </FilesMatch>
+
+  # API requests should go to api.php (if using /api/ prefix in future, but currently just direct)
+  # RewriteRule ^api/(.*)$ api.php [L,QSA]
+
+  # Don't rewrite files or directories
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  # Rewrite everything else to index.html for React Router
+  RewriteRule ^ index.html [L]
+</IfModule>

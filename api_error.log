@@ -1,0 +1,110 @@
+[16-Feb-2026 21:58:40 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'state' in 'field list' in C:\xampp\htdocs\dinostock\api.php:65
+Stack trace:
+#0 C:\xampp\htdocs\dinostock\api.php(65): PDO->query('SELECT id, date...')
+#1 {main}
+  thrown in C:\xampp\htdocs\dinostock\api.php on line 65
+[16-Feb-2026 21:58:40 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'state' in 'field list' in C:\xampp\htdocs\dinostock\api.php:69
+Stack trace:
+#0 C:\xampp\htdocs\dinostock\api.php(69): PDO->query('SELECT id, date...')
+#1 {main}
+  thrown in C:\xampp\htdocs\dinostock\api.php on line 69
+[16-Feb-2026 21:58:49 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'state' in 'field list' in C:\xampp\htdocs\dinostock\api.php:69
+Stack trace:
+#0 C:\xampp\htdocs\dinostock\api.php(69): PDO->query('SELECT id, date...')
+#1 {main}
+  thrown in C:\xampp\htdocs\dinostock\api.php on line 69
+[16-Feb-2026 21:58:49 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'state' in 'field list' in C:\xampp\htdocs\dinostock\api.php:65
+Stack trace:
+#0 C:\xampp\htdocs\dinostock\api.php(65): PDO->query('SELECT id, date...')
+#1 {main}
+  thrown in C:\xampp\htdocs\dinostock\api.php on line 65
+[16-Feb-2026 21:58:51 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'state' in 'field list' in C:\xampp\htdocs\dinostock\api.php:65
+Stack trace:
+#0 C:\xampp\htdocs\dinostock\api.php(65): PDO->query('SELECT id, date...')
+#1 {main}
+  thrown in C:\xampp\htdocs\dinostock\api.php on line 65
+[16-Feb-2026 21:58:51 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'state' in 'field list' in C:\xampp\htdocs\dinostock\api.php:69
+Stack trace:
+#0 C:\xampp\htdocs\dinostock\api.php(69): PDO->query('SELECT id, date...')
+#1 {main}
+  thrown in C:\xampp\htdocs\dinostock\api.php on line 69
+[16-Feb-2026 21:58:52 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'state' in 'field list' in C:\xampp\htdocs\dinostock\api.php:69
+Stack trace:
+#0 C:\xampp\htdocs\dinostock\api.php(69): PDO->query('SELECT id, date...')
+#1 {main}
+  thrown in C:\xampp\htdocs\dinostock\api.php on line 69
+[16-Feb-2026 21:58:52 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'state' in 'field list' in C:\xampp\htdocs\dinostock\api.php:65
+Stack trace:
+#0 C:\xampp\htdocs\dinostock\api.php(65): PDO->query('SELECT id, date...')
+#1 {main}
+  thrown in C:\xampp\htdocs\dinostock\api.php on line 65
+[16-Feb-2026 21:59:56 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'state' in 'field list' in C:\xampp\htdocs\dinostock\api.php:69
+Stack trace:
+#0 C:\xampp\htdocs\dinostock\api.php(69): PDO->query('SELECT id, date...')
+#1 {main}
+  thrown in C:\xampp\htdocs\dinostock\api.php on line 69
+[16-Feb-2026 21:59:56 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'state' in 'field list' in C:\xampp\htdocs\dinostock\api.php:65
+Stack trace:
+#0 C:\xampp\htdocs\dinostock\api.php(65): PDO->query('SELECT id, date...')
+#1 {main}
+  thrown in C:\xampp\htdocs\dinostock\api.php on line 65
+[16-Feb-2026 22:00:06 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'state' in 'field list' in C:\xampp\htdocs\dinostock\api.php:65
+Stack trace:
+#0 C:\xampp\htdocs\dinostock\api.php(65): PDO->query('SELECT id, date...')
+#1 {main}
+  thrown in C:\xampp\htdocs\dinostock\api.php on line 65
+[16-Feb-2026 22:00:06 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'state' in 'field list' in C:\xampp\htdocs\dinostock\api.php:69
+Stack trace:
+#0 C:\xampp\htdocs\dinostock\api.php(69): PDO->query('SELECT id, date...')
+#1 {main}
+  thrown in C:\xampp\htdocs\dinostock\api.php on line 69
+[16-Feb-2026 22:00:38 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'state' in 'field list' in C:\xampp\htdocs\dinostock\api.php:65
+Stack trace:
+#0 C:\xampp\htdocs\dinostock\api.php(65): PDO->query('SELECT id, date...')
+#1 {main}
+  thrown in C:\xampp\htdocs\dinostock\api.php on line 65
+[16-Feb-2026 22:00:38 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'state' in 'field list' in C:\xampp\htdocs\dinostock\api.php:69
+Stack trace:
+#0 C:\xampp\htdocs\dinostock\api.php(69): PDO->query('SELECT id, date...')
+#1 {main}
+  thrown in C:\xampp\htdocs\dinostock\api.php on line 69
+[16-Feb-2026 22:00:51 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'state' in 'field list' in C:\xampp\htdocs\dinostock\api.php:69
+Stack trace:
+#0 C:\xampp\htdocs\dinostock\api.php(69): PDO->query('SELECT id, date...')
+#1 {main}
+  thrown in C:\xampp\htdocs\dinostock\api.php on line 69
+[16-Feb-2026 22:00:51 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'state' in 'field list' in C:\xampp\htdocs\dinostock\api.php:65
+Stack trace:
+#0 C:\xampp\htdocs\dinostock\api.php(65): PDO->query('SELECT id, date...')
+#1 {main}
+  thrown in C:\xampp\htdocs\dinostock\api.php on line 65
+[16-Feb-2026 22:01:04 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'state' in 'field list' in C:\xampp\htdocs\dinostock\api.php:65
+Stack trace:
+#0 C:\xampp\htdocs\dinostock\api.php(65): PDO->query('SELECT id, date...')
+#1 {main}
+  thrown in C:\xampp\htdocs\dinostock\api.php on line 65
+[16-Feb-2026 22:01:04 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'state' in 'field list' in C:\xampp\htdocs\dinostock\api.php:69
+Stack trace:
+#0 C:\xampp\htdocs\dinostock\api.php(69): PDO->query('SELECT id, date...')
+#1 {main}
+  thrown in C:\xampp\htdocs\dinostock\api.php on line 69
+[16-Feb-2026 22:08:38 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'state' in 'field list' in C:\xampp\htdocs\dinostock\api.php:69
+Stack trace:
+#0 C:\xampp\htdocs\dinostock\api.php(69): PDO->query('SELECT id, date...')
+#1 {main}
+  thrown in C:\xampp\htdocs\dinostock\api.php on line 69
+[16-Feb-2026 22:08:38 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'state' in 'field list' in C:\xampp\htdocs\dinostock\api.php:65
+Stack trace:
+#0 C:\xampp\htdocs\dinostock\api.php(65): PDO->query('SELECT id, date...')
+#1 {main}
+  thrown in C:\xampp\htdocs\dinostock\api.php on line 65
+[16-Feb-2026 22:08:39 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'state' in 'field list' in C:\xampp\htdocs\dinostock\api.php:69
+Stack trace:
+#0 C:\xampp\htdocs\dinostock\api.php(69): PDO->query('SELECT id, date...')
+#1 {main}
+  thrown in C:\xampp\htdocs\dinostock\api.php on line 69
+[16-Feb-2026 22:08:39 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'state' in 'field list' in C:\xampp\htdocs\dinostock\api.php:65
+Stack trace:
+#0 C:\xampp\htdocs\dinostock\api.php(65): PDO->query('SELECT id, date...')
+#1 {main}
+  thrown in C:\xampp\htdocs\dinostock\api.php on line 65
